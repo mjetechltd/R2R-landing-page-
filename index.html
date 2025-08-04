@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N60 Login</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js');
+    }
+  </script>
+</head>
+<body>
+  <h2>Login to N60 Device</h2>
+  <input type="text" id="ip" placeholder="Enter device IP" />
+  <button onclick="loginToDevice()">Login & Get Status</button>
+  <button onclick="clearSavedIP()">Clear Saved IP</button>
+  <div id="status"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>

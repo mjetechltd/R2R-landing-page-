@@ -1,0 +1,16 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 2rem;
+  background: #f2f2f2;
+}
+input, button {
+  padding: 0.5rem;
+  margin: 0.5rem 0.5rem 0.5rem 0;
+}
+#status {
+  margin-top: 1rem;
+  white-space: pre-wrap;
+  background: #fff;
+  padding: 1rem;
+  border: 1px solid #ccc;
+}
